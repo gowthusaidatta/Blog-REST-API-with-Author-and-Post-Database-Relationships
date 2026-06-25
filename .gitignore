@@ -1,0 +1,20 @@
+# Maven build outputs
+target/
+work/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment configurations
+.env
+
+# Logs
+logs/
+*.log
